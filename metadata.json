@@ -1,0 +1,6 @@
+{
+  "name": "GRAVITY FLIP: LASER TUNNEL",
+  "description": "High-speed cyber-runner inside an endless multi-tiered neon reactor tunnel with instant gravity inversion, 10 campaign sectors, procedural DnB synth audio, and unlockable runner skins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
